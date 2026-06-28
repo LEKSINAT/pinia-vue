@@ -1,0 +1,40 @@
+/* .counter-boxes{
+    display:flex;
+    gap:20px;
+    margin:25px 0;
+}
+
+.counter-box{
+    flex:1;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    background:#fafbff;
+    border:1px solid #e8ebff;
+}
+
+.counter-box h3{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.counter-number{
+    font-size:48px;
+    font-weight:bold;
+    color:#4f46e5;
+}
+
+.counter-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.counter-buttons button{
+    flex:1;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+} */
